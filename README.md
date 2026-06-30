@@ -425,3 +425,210 @@ The **assets/** folder contains reusable branding and documentation resources.
 | architecture_banner.png | Architecture Documentation Banner |
 
 ---
+# 🚀 Getting Started
+
+Follow these steps to run the project in your Databricks workspace.
+
+## Prerequisites
+
+Before getting started, ensure you have access to:
+
+- Databricks Workspace
+- Unity Catalog
+- Databricks Serverless Compute
+- SQL Warehouse
+- MLflow
+- Required Python libraries
+
+---
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/<your-github-username>/Shield-SJ-Intelligent-Financial-Fraud-Detection.git
+
+cd Shield-SJ-Intelligent-Financial-Fraud-Detection
+```
+
+---
+
+## Import the Notebooks
+
+Import the notebooks from the **notebooks/** directory into your Databricks workspace.
+
+- `shield_sj_fraud_detection_pipeline.ipynb`
+- `agent_shield_sj_fraud_detection.ipynb`
+
+---
+
+## Configure Databricks
+
+Configure:
+
+- Unity Catalog
+- SQL Warehouse
+- Serverless Compute
+- MLflow
+- Required permissions
+
+Detailed instructions are available in:
+
+📄 **docs/databricks_setup.md**
+
+---
+
+## Execute the Pipeline
+
+Run the **Shield-SJ Fraud Detection Pipeline** notebook.
+
+The pipeline automatically performs:
+
+- Data Ingestion
+- Bronze Layer Creation
+- Silver Layer Transformation
+- Gold Feature Engineering
+- XGBoost Model Training
+- MLflow Model Registration
+- Fraud Prediction
+- Fraud Alert Generation
+- OCR Receipt Verification
+- Data Validation
+
+---
+
+## Explore the Results
+
+After the pipeline completes successfully, you can explore:
+
+- AI/BI Dashboard
+- Genie Space
+- Mosaic AI Customer Service Agent
+- Fraud Prediction Tables
+- Fraud Alerts
+- OCR Review Results
+
+---
+
+# 📦 Generated Artifacts
+
+The pipeline produces the following outputs.
+
+| Artifact | Description |
+|-----------|-------------|
+| bronze_transactions | Raw financial transactions |
+| silver_transactions | Cleaned and standardized transactions |
+| gold_features | Machine learning feature dataset |
+| fraud_predictions | Fraud prediction results |
+| fraud_alerts | High-risk fraud transactions |
+| scanned_fraud_review | OCR verification results |
+| XGBoost Model | Registered MLflow model |
+
+---
+
+# 🔐 Data Governance
+
+The project uses Unity Catalog for centralized governance.
+
+Features include:
+
+- Centralized Metadata
+- Table Access Control
+- Model Governance
+- Version Control
+- Secure Data Access
+
+---
+
+# 📈 Scalability
+
+The solution is designed with scalability in mind.
+
+Key capabilities include:
+
+- Distributed processing with Apache Spark
+- Delta Lake storage
+- Medallion Architecture
+- MLflow Model Registry
+- Serverless Compute
+- Modular pipeline design
+
+---
+
+# 🔮 Future Enhancements
+
+Potential improvements include:
+
+- Real-time fraud detection using Structured Streaming
+- Kafka-based event ingestion
+- Graph-based fraud detection
+- Explainable AI using SHAP
+- Ensemble Machine Learning Models
+- Automated Model Retraining
+- CI/CD Integration
+- REST API Integration
+- External Banking System Integration
+- Multi-Agent AI Workflows
+
+---
+
+# 🏆 Hackathon Achievement
+
+This project was developed during the **Infosys Hackathon**.
+
+### Achievement
+
+- 🏅 Selected among the **Top 8 Finalist Teams**
+- 🏦 Developed an end-to-end Intelligent Financial Fraud Detection Platform
+- 🤖 Combined Data Engineering, Machine Learning, OCR, Business Intelligence, and Generative AI into a unified Lakehouse solution
+
+---
+
+# 👥 Team
+
+**Team Name**
+
+Shield-SJ
+
+---
+
+# 🙏 Acknowledgements
+
+Special thanks to:
+
+- Databricks Lakehouse Platform
+- Apache Spark Community
+- MLflow
+- XGBoost
+- Tesseract OCR
+- Infosys Hackathon Organizers
+
+for providing the tools and platform that made this project possible.
+
+---
+
+# 📄 License
+
+This repository is intended for educational and portfolio purposes.
+
+If you plan to reuse or extend this work, please provide appropriate attribution.
+
+---
+
+# ⭐ Support
+
+If you found this project interesting or useful:
+
+- ⭐ Star this repository
+- 🍴 Fork the repository
+- 💡 Share feedback or suggestions
+- 🤝 Connect with me on LinkedIn
+
+---
+
+<p align="center">
+
+**Thank you for visiting the Shield-SJ repository!**
+
+Built with ❤️ using Databricks Lakehouse, PySpark, XGBoost, MLflow, OCR, and AI.
+
+</p>
