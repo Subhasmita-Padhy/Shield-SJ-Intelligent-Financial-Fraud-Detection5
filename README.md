@@ -209,3 +209,219 @@ Genie Space   Mosaic AI Agent
 ```
 
 ---
+# 🤖 AI Components
+
+The solution extends beyond traditional machine learning by integrating Databricks AI services to make fraud analysis more interactive and accessible.
+
+## 📊 AI/BI Dashboard
+
+The AI/BI Dashboard provides an executive view of fraud activity across the organization.
+
+### Features
+
+- Executive KPI Dashboard
+- Fraud Rate Analysis
+- Merchant Risk Analysis
+- Geographic Fraud Analysis
+- Model Performance Metrics
+- OCR Verification Results
+- Fraud Trend Monitoring
+
+---
+
+## 💬 Genie Space
+
+Genie Space enables users to query fraud datasets using natural language instead of SQL.
+
+### Example Questions
+
+- How many transactions were flagged as fraud?
+- Which merchant category has the highest fraud rate?
+- Show the top 10 highest-risk transactions.
+- What is the biggest financial loss due to fraud?
+- Which country has the highest fraud amount?
+
+---
+
+## 🤖 Mosaic AI Customer Service Agent
+
+The AI-powered Customer Service Agent assists fraud analysts by retrieving live fraud information.
+
+### Supported Capabilities
+
+- Transaction Lookup
+- Customer History
+- Fraud Alert Verification
+- OCR Receipt Review
+- System Overview
+- Fraud Investigation Assistance
+
+---
+
+# 📸 Project Screenshots
+
+## 📊 Dashboard Overview
+
+High-level fraud monitoring dashboard displaying total transactions, fraud cases, fraud rate, fraud amount, monthly trends, and quick access to the AI Assistant.
+
+<p align="center">
+<img src="screenshots/dashboard_overview.png" width="95%">
+</p>
+
+---
+
+## 📈 Fraud Intelligence Dashboard
+
+Interactive fraud analytics covering merchant categories, transaction types, cross-border fraud, hourly fraud trends, weekend analysis, and OCR review results.
+
+<p align="center">
+<img src="screenshots/fraud_intelligence.png" width="95%">
+</p>
+
+---
+
+## 🚨 High-Risk Transactions
+
+Displays fraud probability distributions and the highest-risk transactions identified by the machine learning model.
+
+<p align="center">
+<img src="screenshots/high_risk_transactions.png" width="95%">
+</p>
+
+---
+
+## 📉 Model Performance
+
+Displays Precision, Recall, F1 Score, Accuracy, Confusion Matrix, Feature Importance, and Pipeline Lineage.
+
+<p align="center">
+<img src="screenshots/model_performance.png" width="95%">
+</p>
+
+---
+
+## 💬 Genie Space
+
+Business users can explore fraud data using natural language without writing SQL.
+
+<p align="center">
+<img src="screenshots/genie_space.png" width="95%">
+</p>
+
+---
+
+## 🤖 Customer Service Agent
+
+AI-powered fraud investigation assistant capable of reviewing transactions, OCR results, customer history, and fraud alerts.
+
+<p align="center">
+<img src="screenshots/customer_service_agent.png" width="95%">
+</p>
+
+---
+
+# 📂 Repository Structure
+
+```text
+Shield-SJ-Intelligent-Financial-Fraud-Detection/
+│
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── .gitignore
+│
+├── assets/
+│   ├── banner.png
+│   ├── logo.png
+│   └── architecture_banner.png
+│
+├── architecture/
+│   ├── solution_architecture.png
+│   ├── medallion_architecture.png
+│   ├── pipeline_flow.png
+│   └── ai_architecture.png
+│
+├── screenshots/
+│   ├── dashboard_overview.png
+│   ├── fraud_intelligence.png
+│   ├── high_risk_transactions.png
+│   ├── model_performance.png
+│   ├── genie_space.png
+│   └── customer_service_agent.png
+│
+├── notebooks/
+│   ├── shield_sj_fraud_detection_pipeline.ipynb
+│   └── agent_shield_sj_fraud_detection.ipynb
+│
+└── docs/
+    ├── databricks_setup.md
+    ├── architecture.md
+    ├── pipeline.md
+    ├── ai_components.md
+    └── troubleshooting.md
+```
+
+---
+
+# 📒 Notebooks
+
+## shield_sj_fraud_detection_pipeline.ipynb
+
+Main Databricks notebook implementing the complete fraud detection workflow.
+
+### Pipeline Stages
+
+- Environment Setup
+- Bronze Layer
+- Silver Layer
+- Gold Feature Engineering
+- Model Training
+- MLflow Registration
+- Batch Prediction
+- Fraud Alert Generation
+- OCR Receipt Verification
+- Validation
+
+---
+
+## agent_shield_sj_fraud_detection.ipynb
+
+Implements the AI-powered Customer Service Agent.
+
+### Features
+
+- Transaction Lookup
+- Customer History
+- Fraud Alert Verification
+- OCR Receipt Review
+- System Overview
+- MLflow Agent Logging
+- Model Serving Endpoint
+
+---
+
+# 📚 Documentation
+
+Detailed documentation is available under the **docs/** directory.
+
+| Document | Description |
+|----------|-------------|
+| databricks_setup.md | Databricks Workspace Setup |
+| architecture.md | Overall Solution Architecture |
+| pipeline.md | End-to-End Pipeline Documentation |
+| ai_components.md | AI Components Documentation |
+| troubleshooting.md | Common Issues and Solutions |
+
+---
+
+# 📁 Assets
+
+The **assets/** folder contains reusable branding and documentation resources.
+
+| Asset | Purpose |
+|--------|----------|
+| banner.png | GitHub Repository Banner |
+| logo.png | Shield-SJ Project Logo |
+| architecture_banner.png | Architecture Documentation Banner |
+
+---
